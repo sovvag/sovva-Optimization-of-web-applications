@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320">
-  <rect width="480" height="320" rx="20" fill="#E8EEFF"/>
-  <circle cx="240" cy="110" r="48" fill="#C8A38D"/>
-  <rect x="160" y="165" width="160" height="120" rx="80" fill="#1B4DFF"/>
-  <text x="240" y="300" text-anchor="middle" fill="#0B1B3F" font-family="Arial,sans-serif" font-size="16">Врач-офтальмолог</text>
-</svg>
