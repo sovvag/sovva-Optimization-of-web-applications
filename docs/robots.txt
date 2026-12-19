@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://github.com/sovvag/sovva-Optimization-of-web-applications/tree/main/ЛАБЫ/сайтик%20для%20лаб/sitemap.xml
